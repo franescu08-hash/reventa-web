@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reventa Express</title>
+<style>
+  /* Reset y tipografía */
+  * { margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif; }
+  body { background:#f0f2f5; color:#333; }
+
+  /* Header */
+  header {
+    background: linear-gradient(90deg, #ff7e5f, #feb47b);
+    color:white;
+    padding:30px 20px;
+    text-align:center;
+  }
+  header h1 { font-size:2.5em; margin-bottom:10px; }
+  nav a {
+    color:white; margin:0 15px;
+    text-decoration:none; font-weight:bold;
+    transition:0.3s;
+  }
+  nav a:hover { text-decoration:underline; }
+
+  /* Secciones */
+  section { padding:60px 20px; text-align:center; }
+  section h2 { font-size:2em; margin-bottom:20px; color:#ff7e5f; }
+
+  /* Productos */
+  .productos {
+    display:flex; flex-wrap:wrap; justify-content:center; gap:25px;
+  }
+  .producto {
+    background:white; border-radius:10px; width:220px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1); overflow:hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .producto:hover { transform:translateY(-5px); box-shadow:0 8px 20px rgba(0,0,0,0.2); }
+  .producto img { width:100%; height:200px; object-fit:cover; }
+  .producto h3 { margin:15px 0 10px 0; color:#ff7e5f; }
+  .producto p { margin-bottom:15px; font-weight:bold; font-size:1.1em; }
+  .producto button {
+    background:#ff7e5f; color:white; border:none; padding:10px 15px;
+    margin-bottom:15px; border-radius:5px; cursor:pointer; transition:0.3s;
+  }
+  .producto button:hover { background:#feb47b; }
+
+  /* Cómo comprar */
+  .como-comprar p { max-width:600px; margin:0 auto; font-size:1.1em; line-height:1.6; }
+
+  /* Contacto */
+  .contacto a {
+    display:inline-block; margin-top:15px;
+    background:#25d366; color:white; padding:12px 25px;
+    border-radius:50px; text-decoration:none; font-weight:bold;
+    transition:0.3s;
+  }
+  .contacto a:hover { background:#128c7e; }
+
+  /* Footer */
+  footer { background:#333; color:white; text-align:center; padding:20px; }
+
+  /* Responsive */
+  @media(max-width:600px){
+    .productos { flex-direction:column; align-items:center; }
+    header h1 { font-size:2em; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Reventa Express</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#como-comprar">Cómo Comprar</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section id="inicio">
+  <h2>Bienvenido a Reventa Express</h2>
+  <p>Los mejores productos al mejor precio. Compra fácil y recibe rápido en tu casa.</p>
+</section>
+
+<section id="productos">
+  <h2>Productos Destacados</h2>
+  <div class="productos">
+    <div class="producto">
+      <img src="https://via.placeholder.com/220x200" alt="Producto 1">
+      <h3>Producto 1</h3>
+      <p>$15</p>
+      <button>Comprar</button>
+    </div>
+    <div class="producto">
+      <img src="https://via.placeholder.com/220x200" alt="Producto 2">
+      <h3>Producto 2</h3>
+      <p>$25</p>
+      <button>Comprar</button>
+    </div>
+    <div class="producto">
+      <img src="https://via.placeholder.com/220x200" alt="Producto 3">
+      <h3>Producto 3</h3>
+      <p>$30</p>
+      <button>Comprar</button>
+    </div>
+  </div>
+</section>
+
+<section id="como-comprar" class="como-comprar">
+  <h2>Cómo Comprar</h2>
+  <p>Es muy fácil: selecciona el producto que te guste, haz clic en “Comprar” y serás redirigido a WhatsApp para finalizar tu pedido. Recibirás tu producto en la puerta de tu casa en pocos días.</p>
+</section>
+
+<section id="contacto" class="contacto">
+  <h2>Contacto</h2>
+  <p>¿Tienes dudas o quieres más información? Contáctanos por WhatsApp:</p>
+  <a href="https://wa.me/tu-numero" target="_blank">Enviar mensaje</a>
+</section>
+
+<footer>
+  <p>&copy; 2025 Reventa Express. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
